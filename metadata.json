@@ -1,0 +1,6 @@
+{
+  "name": "Flp Tracker",
+  "description": "A simple CRM and Daily Tracker for Forever Living Products team in Urdu and English. Ideal alternative to Notion/Excel sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
